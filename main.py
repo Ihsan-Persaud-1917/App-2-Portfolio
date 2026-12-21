@@ -28,14 +28,21 @@ Below you can find some of the apps I have built in Python. Feel free to contact
 '''  
 st.write(content_2)
 
-col_3, col_4 = st.columns(2)
+col_3, empty_col, col_4 = st.columns([1.5, 0.5, 1.5])
 
 projects = pandas.read_csv('data.csv', sep=',')
 
 with col_3:
-    for index, project in projects[0:10].iterrows(): # iterrows already gives you a tuple that contains an index and the row of data so no need to use enumerate here
-        st.subheader(f"{index + 1}. {project['title']}")
-    
+    for index, row in projects[0:10].iterrows(): # iterrows already gives you a tuple that contains an index and the row of data so no need to use enumerate here
+        st.subheader(f"{index + 1}. {row['title']}")
+        st.write(f"[Source Code]({row['url']})")
+        st.write(row['description'])
+        st.image(f"images/{row['image']}")
+
+
 with col_4:
-    for index, project in projects[10:20].iterrows(): # [A:B] is exclusive of B so the range is: A <= x < B  
-        st.subheader(f"{index + 1}. {project['title']}")
+    for index, row in projects[10:20].iterrows(): # [A:B] is exclusive of B so the range is: A <= x < B  
+        st.subheader(f"{index + 1}. {row['title']}")
+        st.write(f"[Source Code]({row['url']})")
+        st.write(row['description'])
+        st.image(f"images/{row['image']}")
