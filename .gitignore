@@ -184,3 +184,4 @@ cython_debug/
 
 
 company/
+send_email.py
