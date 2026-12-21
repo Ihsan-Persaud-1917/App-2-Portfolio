@@ -1,4 +1,5 @@
 import streamlit as st
+import popup_message
 
 st.header('Contact Us')
 
@@ -11,4 +12,4 @@ with st.form(key='email_forms'):
     
     if button:
         message = user_message + '\n' + user_email
-        # send_email_function(message)
+        popup_message.send_function()
