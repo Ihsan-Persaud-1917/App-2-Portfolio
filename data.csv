@@ -7,7 +7,7 @@ Positive News Site,A website that gets data from a news API and uses sentiment a
 Weather API,A REST API built with Python and Flask to serve historical weather data for various cities.,https://github.com/Ihsan-Persaud-1917/App-6-Weather-API,6.png
 Download Cleaner,A script that monitors the Downloads folder and deletes old files keeping the folder clean.,https://github.com/Ihsan-Persaud-1917/App-7-Weather-Forecaster,7.png
 Tour Scraper,A program that checks a music band's website and sends an email when there are new tours.,https://github.com/Ihsan-Persaud-1917/App-8-Book-Analysis,8.png
-Helper Chatbot,A chatbot that knows about a specific topic and answers questions regarding that topic.,https://pythonhow.com,9.png
+Helper Chatbot,A chatbot that knows about a specific topic and answers questions regarding that topic.,https://github.com/Ihsan-Persaud-1917/App-9-Email-Webcam-Detection,9.png
 Open Domain Chatbot,A chatbot built that can discuss anything with a human and is built using the Facebook API.,https://pythonhow.com,10.png
 Webcam Motion Detector,A program that monitors the computer webcam and sends an email when a new object enters the view.,https://pythonhow.com,11.png
 Typing Analyzer,A program that monitors the computer keyboard and returns the most typed words of the session.,https://pythonhow.com,12.png
